@@ -1,0 +1,9 @@
+services:
+  python-health-api:
+    build: .
+    container_name: python-health-api
+    ports:
+      - "5000:5000"
+    environment:
+      APP_ENV: docker
+    restart: unless-stopped
