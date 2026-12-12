@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Python Flask Health API (Docker)
 
 A small portfolio project that demonstrates a Python REST service packaged in Docker. It exposes health and runtime information endpoints useful in basic operations monitoring.
@@ -42,3 +43,6 @@ Open `http://localhost:5000/health`.
 ## Suggested next improvements
 
 Add automated tests with pytest, structured JSON logging, Prometheus metrics, and a CI workflow that builds the image on each push.
+=======
+# python-flask-health-api
+>>>>>>> b1f8078cdc426ae5e76c66f86c1572d486c5ebce
